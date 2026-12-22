@@ -1,0 +1,2 @@
+# SAYGH
+Lightweight Idle Clicker
